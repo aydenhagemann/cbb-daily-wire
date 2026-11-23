@@ -8,3 +8,4 @@
 - [Thursday, November 19, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-11-19.html)
 - [Friday, November 20, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-11-20.html)
 - [Saturday, November 21, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-11-21.html)
+- [Sunday, November 22, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-11-22.html)
