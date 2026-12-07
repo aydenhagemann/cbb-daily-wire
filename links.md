@@ -22,3 +22,4 @@
 - [Thursday, December 3, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-12-03.html)
 - [Friday, December 4, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-12-04.html)
 - [Saturday, December 5, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-12-05.html)
+- [Sunday, December 6, 2026](https://aydenhagemann.github.io/cbb-daily-wire/2026-12-06.html)
